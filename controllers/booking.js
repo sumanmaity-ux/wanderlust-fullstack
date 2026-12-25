@@ -8,5 +8,5 @@ module.exports.renderMyBookings = async (req, res) => {
     .populate("listing")
     .sort({ createdAt: -1 });
 
-    res.render("listings/myBookings.ejs", { bookings });
+    res.render("listings/mybookings.ejs", { bookings });
 };
