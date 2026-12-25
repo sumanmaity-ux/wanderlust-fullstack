@@ -1,12 +1,56 @@
 const Listing = require("../models/listing");
+const User = require("../models/user.js");
 const mbxGeocoding = require("@mapbox/mapbox-sdk/services/geocoding");
 const mapToken = process.env.MAP_TOKEN;
 const geocodingClient = mbxGeocoding({ accessToken: mapToken});
 
 
 module.exports.index = async (req, res) => {
-    const allListings = await Listing.find({});
-    res.render("listings/index.ejs", { allListings });
+    let { search, category, minPrice, maxPrice } = req.query;
+
+    let filter = {};
+
+    
+    if (search) {
+        filter.$or = [
+            { title: { $regex: search, $options: "i" } },
+            { location: { $regex: search, $options: "i" } },
+            { country: { $regex: search, $options: "i" } }
+        ];
+    }
+
+    
+    if (category) {
+        filter.category = category;
+    }
+
+    
+    if (minPrice !== undefined && minPrice !== "") {
+        filter.price = { ...filter.price, $gte: Number(minPrice) };
+    }
+
+    
+    if (maxPrice !== undefined && maxPrice !== "") {
+        filter.price = { ...filter.price, $lte: Number(maxPrice) };
+    }
+
+    const allListings = await Listing.find(filter);
+
+    let wishlist = [];
+    if(req.user){
+        const user = await
+        User.findById(req.user._id);
+        wishlist = user.wishlist.map(id => id.toString());
+    }
+
+    res.render("listings/index.ejs", {
+        allListings,
+        search,
+        category,
+        minPrice,
+        maxPrice,
+        wishlist
+    });
 };
 
 module.exports.renderNewForm = (req, res) => {
@@ -68,21 +112,39 @@ module.exports.renderEditForm = async(req, res) => {
     res.render("listings/edit.ejs", { listing, originalImageUrl });
 };
 
-module.exports.updateListing = async(req, res) => {
-    let { id } = req.params;
-    let listing = await Listing.findByIdAndUpdate(id, { ...req.body.listing });
 
-    if(typeof req.file !== "undefined") {
-    let url = req.file.path;
-    let filename = req.file.filename;
-    listing.image = { url, filename };
-    await listing.save();
+module.exports.updateListing = async (req, res) => {
+    let { id } = req.params;
+
+    let response = await geocodingClient
+        .forwardGeocode({
+            query: req.body.listing.location,
+            limit: 1,
+        })
+        .send();
+
+    let listing = await Listing.findByIdAndUpdate(
+        id,
+        { ...req.body.listing },
+        { new: true, runValidators: true }
+    );
+
+    if (response.body.features.length > 0) {
+        listing.geometry = response.body.features[0].geometry;
     }
+
+    if (typeof req.file !== "undefined") {
+        let url = req.file.path;
+        let filename = req.file.filename;
+        listing.image = { url, filename };
+    }
+
+    await listing.save();
 
     req.flash("success", "Listing Updated!");
     res.redirect(`/listings/${id}`);
-
 };
+
 
 module.exports.destroyListing = async(req, res) => {
     let {id} = req.params;

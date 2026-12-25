@@ -1,31 +1,210 @@
 <style>
+    
     .search-btn {
         background-color: #fe424d;
         color: #fff;
         border-radius: 25px;
-        padding: 0 1rem 0 1rem;
+        padding: 0.5rem 1rem;
+        white-space: nowrap;
     }
-     .search-btn:hover {
+
+    .search-btn:hover {
         background-color: #fe424d;
         color: #fff;
     }
+
     .search-btn i {
-        display: inline;
         margin-right: 0.5rem;
     }
+
+    
     .search-input {
         border-radius: 25px;
-        padding: 0.5rem 3rem 0.5rem 3rem;
+        padding: 0.5rem 1rem;
         font-size: 1rem;
+        min-width: 0;
+    }
+
+    .navbar-search-form {
+        display: flex;
+        width: 100%;
+    }
+
+    .navbar-nav .nav-link,
+    .navbar-collapse > .nav-link {
+        white-space: nowrap;
+    }
+
+    @media (max-width: 1288px) {
+
+        .navbar .container-fluid {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            position: relative;
+        }
+
+        
+        .navbar-brand {
+            order: 0;
+            margin-right: 8px;
+        }
+
+        
+        .navbar .explore-link {
+            display: flex !important;
+            order: 1;
+            margin-right: auto;
+            position: static;
+            transform: none;
+            white-space: nowrap;
+            align-items: center;
+        }
+
+        
+        .desktop-explore-link {
+            display: none !important;
+        }
+
+        
+        .navbar-expand-lg .navbar-toggler {
+            display: block !important;
+            order: 2;
+            margin-left: auto;
+        }
+
+        
+        .navbar-search-container {
+            order: 3;
+            position: static !important;
+            transform: none !important;
+            flex: 0 0 100%;
+            width: 100%;
+            padding: 10px 0;
+        }
+
+        .navbar-search-form {
+            width: 100%;
+        }
+
+        .search-input {
+            flex: 1;
+            min-width: 0;
+        }
+
+    
+        .navbar-expand-lg .navbar-collapse {
+            order: 4;
+            flex: 0 0 100%;
+            width: 100%;
+        }
+
+        .navbar-expand-lg .navbar-collapse.collapse:not(.show) {
+            display: none !important;
+        }
+
+        .navbar-expand-lg .navbar-collapse.collapse.show {
+            display: flex !important;
+            flex-direction: column;
+            align-items: flex-start;
+            background-color: white;
+            padding: 10px 5px;
+        }
+
+        .navbar-collapse > .nav-link {
+            width: 100%;
+            padding: 8px 0;
+        }
+    }
+
+    @media (min-width: 1289px) {
+
+        .navbar .container-fluid {
+            position: relative;
+            display: flex;
+            align-items: center;
+        }
+
+        
+        .navbar-brand {
+            order: 0;
+            margin-right: 8px;
+        }
+
+    
+        .navbar .explore-link {
+            display: flex !important;
+            order: 1;
+            margin-right: 0 !important;
+            position: static !important;
+            transform: none !important;
+            align-items: center;
+        }
+
+    
+        .desktop-explore-link {
+            display: none !important;
+        }
+
+        .navbar-search-container {
+            position: absolute;
+            left: 50%;
+            top: 50%;
+            transform: translate(-50%, -50%);
+            width: 400px;
+            order: 2;
+        }
+
+        .navbar-search-form {
+            width: 100%;
+        }
+
+        .search-input {
+            flex: 1;
+        }
+
+        .navbar .navbar-collapse {
+            order: 3;
+            margin-left: auto;
+            flex: 0 0 auto;
+            display: flex !important;
+            align-items: center;
+            gap: 15px;
+        }
+
+        .navbar-collapse > .nav-link {
+            padding-left: 0;
+            padding-right: 0;
+        }
+    }
+
+    @media (max-width: 480px) {
+
+        .search-input {
+            font-size: 0.9rem;
+            padding: 0.5rem 0.8rem;
+        }
+
+        .search-btn {
+            padding: 0.5rem 0.8rem;
+        }
+
+        .fa-compass {
+            font-size: 1.7rem;
+        }
     }
 </style>
 
 <nav class="navbar navbar-expand-lg bg-white border-bottom sticky-top">
+
     <div class="container-fluid">
 
         <a class="navbar-brand" href="/listings">
             <i class="fa-regular fa-compass"></i>
         </a>
+        <div class="explore-link">
+                <a class="nav-link" href="/listings">Explore</a>
+            </div>
 
         <button class="navbar-toggler" type="button"
             data-bs-toggle="collapse"
@@ -37,30 +216,72 @@
             <span class="navbar-toggler-icon"></span>
         </button>
 
+        <div class="navbar-search-container">
+
+            <form action="/listings" method="GET" class="navbar-search-form" role="search">
+
+    <input
+        class="form-control me-2 search-input"
+        type="search"
+        name="search"
+        placeholder="Search destinations"
+        value="<%= typeof search !== 'undefined' ? search : '' %>"
+    />
+
+    <button class="btn search-btn" type="submit">
+        <i class="fa-solid fa-magnifying-glass"></i>
+        Search
+    </button>
+
+        </form>
+
+        </div>
+
         <div class="collapse navbar-collapse" id="navbarNavAltMarkup">
-            <div class="navbar-nav">
-                <a class="nav-link" href="/listings">Explore</a>
-            </div>
-            <div class="navbar-nav ms-auto">
-                <form class="d-flex" role="search">
-                    <input class="form-control me-2 search-input" type="search" placeholder="Search destinations"
-                    />
-                    <button class=" btn search-btn" type="submit">
-                        <i class="fa-solid fa-magnifying-glass"></i>Search</button>
-                </form>
-            </div>
-            <div class="navbar-nav ms-auto">
-                <a class="nav-link" href="/listings/new">Airbnb your home</a>
+
+
+    <% if(currUser) { %>
+        <a class="nav-link" href="/wishlist">
+            <i class="fa-solid fa-heart" style="color: #fe424d;"></i>
+            Wishlist
+        </a>
+    <% } %>
+
+    <% if(currUser) { %>
+    <a class="nav-link" href="/bookings">
+        <i class="fa-solid fa-suitcase" style="color: #fe424d;"></i>
+        My Bookings
+    </a>
+<% } %>
+
+    <a class="nav-link" href="/listings/new">
+        Airbnb your home
+    </a>
+
                 <% if(!currUser) { %>
-                <a class="nav-link" href="/signup"><b>Sign up</b></a>
-                <a class="nav-link" href="/login"><b>Log in</b></a>
+
+                    <a class="nav-link" href="/signup">
+                        <b>Sign up</b>
+                    </a>
+
+                    <a class="nav-link" href="/login">
+                        <b>Log in</b>
+                    </a>
+
                 <% } %>
 
                 <% if(currUser) { %>
-                <a class="nav-link" href="/logout">Log out</a>
-                <% } %>
-            </div>
-        </div>
 
-    </div>
-</nav>
+                    <a class="nav-link" href="/logout">
+                        Log out
+                    </a>
+
+                <% } %>
+
+                </div>
+
+                </div>
+
+            </div>
+
+        </nav>

@@ -19,7 +19,10 @@ const listingSchema = new Schema({
             default: "https://images.unsplash.com/photo-1570129477492-45c003edd2be?q=80&w=870&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
         }
     },
-    price: Number,
+    price: {
+        type: Number,
+        required: true,
+    },
     location: String,
     country: String,
     reviews: [
@@ -43,10 +46,12 @@ const listingSchema = new Schema({
         required: true,
     },
    },
-//    category: {
-//     type: String,
-//     enum: ["mountains", "arctic", "farms", "deserts"]
-//    }
+   category: {
+    type: String,
+    enum: ["Rooms", "Iconic Cities", "Mountains", "Castles", "Amazing Pools",
+            "Camping", "Farms", "Arctic", "Domes", "Boats", "Deserts"],
+    default: "Rooms"
+   }
 });
 
 listingSchema.post("findOneAndDelete", async(listing) => {
