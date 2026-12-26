@@ -156,7 +156,7 @@ http://localhost:8080/listings
 ---
 
 📁 Project Structure
-
+```text
 Wanderlust/
 │
 ├── controllers/
@@ -184,7 +184,7 @@ Wanderlust/
 ├── schema.js
 ├── package.json
 └── package-lock.json
-
+```text
 ---
 
 🚀 Future Improvements
