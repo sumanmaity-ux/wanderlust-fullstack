@@ -77,42 +77,40 @@ Wanderlust is a full-stack accommodation listing and booking web application ins
 📸 Screenshots
 
 1. Explore Page
-<p align="center">
-  <img src="screenshots/explore.png" width="100%" alt="Wanderlust Explore Page">
-  <br>
-  <em>Explore properties with destination search, category navigation, and price filters.</em
-                                                                                           
-</p>2. Property Details Page
-<p align="center">
-  <img src="screenshots/listing-details.png" width="100%" alt="Property Details Page">
-  <br>
-  <em>View property information, location maps, pricing, and guest reviews.</em>
-</p>3. Booking Modal
 
-<p align="center">
-  <img src="screenshots/booking.png" width="100%" alt="Booking Modal">
-  <br>
-  <em>Book a stay by selecting dates and guests with automatic price calculation.</em>
-</p>4. Wishlist Page
+"Wanderlust Explore Page" (./screenshots/explore.png)
 
-<p align="center">
-  <img src="screenshots/wishlist.png" width="100%" alt="Wishlist Page">
-  <br>
-  <em>Save and manage your favourite accommodation listings.</em>
-</p>5. My Bookings Page
+Explore properties with destination search, category navigation, and price filters.
 
-<p align="center">
-  <img src="screenshots/mybooking.png" width="100%" alt="My Bookings Page">
-  <br>
-  <em>View and manage confirmed and cancelled bookings.</em>
-</p>6. Mobile Responsive View
+2. Property Details Page
 
-<p align="center">
-  <img src="screenshots/mobile-view.png" width="100%" alt="Mobile Responsive View">
-  <br>
-  <em>Responsive Wanderlust experience across mobile screen sizes.</em>
-</p>
+"Property Details Page" (./screenshots/listing-details.png)
 
+View property information, location maps, pricing, and guest reviews.
+
+3. Booking Modal
+
+"Booking Modal" (./screenshots/booking.png)
+
+Book a stay by selecting dates and guests with automatic price calculation.
+
+4. Wishlist Page
+
+"Wishlist Page" (./screenshots/wishlist.png)
+
+Save and manage your favourite accommodation listings.
+
+5. My Bookings Page
+
+"My Bookings Page" (./screenshots/mybooking.png)
+
+View and manage confirmed and cancelled bookings.
+
+6. Mobile Responsive View
+
+"Mobile Responsive View" (./screenshots/mobile-view.png)
+
+Responsive Wanderlust experience across mobile screen sizes.
 ⚙️ Installation and Setup
 
 Follow these steps to run the project locally.
