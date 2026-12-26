@@ -78,27 +78,52 @@ Wanderlust is a full-stack accommodation listing and booking web application ins
 
 ### 1. Explore Page
 
-[![Explore Page](./explore.png)](./explore.png)
+<p align="center">
+  <img src="screensshots/explore.png" width="100%" alt="Wanderlust Explore Page">
+  <br>
+  <em>Explore properties with destination search, category navigation, and price filters.</em>
+</p>
 
 ### 2. Property Details Page
 
-[![Property Details](./listing-details.png)](./listing-details.png)
+<p align="center">
+  <img src="screensshots/listing-details.png" width="100%" alt="Property Details Page">
+  <br>
+  <em>View property information, location maps, pricing, and guest reviews.</em>
+</p>
 
 ### 3. Booking Modal
 
-[![Booking](./booking.png)](./booking.png)
+<p align="center">
+  <img src="screensshots/booking.png" width="100%" alt="Booking Modal">
+  <br>
+  <em>Book a stay by selecting dates and guests with automatic price calculation.</em>
+</p>
 
 ### 4. Wishlist Page
 
-[![Wishlist](./wishlist.png)](./wishlist.png)
+<p align="center">
+  <img src="screensshots/wishlist.png" width="100%" alt="Wishlist Page">
+  <br>
+  <em>Save and manage your favourite accommodation listings.</em>
+</p>
 
 ### 5. My Bookings Page
 
-[![My Bookings](./mybooking.png)](./mybooking.png)
+<p align="center">
+  <img src="screensshots/mybooking.png" width="100%" alt="My Bookings Page">
+  <br>
+  <em>View and manage confirmed and cancelled bookings.</em>
+</p>
 
 ### 6. Mobile Responsive View
 
-[![Mobile View](./mobile-view.png)](./mobile-view.png)
+<p align="center">
+  <img src="screensshots/mobile-view.png" width="100%" alt="Mobile Responsive View">
+  <br>
+  <em>Responsive Wanderlust experience across mobile screen sizes.</em>
+</p>
+
 Follow these steps to run the project locally.
 
 1. Clone the repository
