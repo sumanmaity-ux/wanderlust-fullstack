@@ -172,14 +172,22 @@ Wanderlust/
 │   ├── js/
 │   └── images/
 │
+├── screensshots/
+│   ├── explore.png
+│   ├── listing-details.png
+│   ├── booking.png
+│   ├── wishlist.png
+│   ├── mybooking.png
+│   └── mobile-view.png
+│
 ├── utils/
 ├── app.js
 ├── middleware.js
 ├── cloudConfig.js
 ├── schema.js
 ├── package.json
+├── package-lock.json
 └── .env.example
-
 ---
 
 🚀 Future Improvements
