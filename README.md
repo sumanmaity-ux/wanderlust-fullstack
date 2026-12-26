@@ -155,8 +155,9 @@ http://localhost:8080/listings
 
 ---
 
-📁 Project Structure
+## 📁 Project Structure
 
+```text
 Wanderlust/
 │
 ├── controllers/
@@ -166,12 +167,10 @@ Wanderlust/
 │   ├── includes/
 │   ├── layouts/
 │   └── listings/
-│
 ├── public/
 │   ├── css/
 │   ├── js/
 │   └── images/
-│
 ├── screensshots/
 │   ├── explore.png
 │   ├── listing-details.png
@@ -179,15 +178,13 @@ Wanderlust/
 │   ├── wishlist.png
 │   ├── mybooking.png
 │   └── mobile-view.png
-│
 ├── utils/
 ├── app.js
 ├── middleware.js
 ├── cloudConfig.js
 ├── schema.js
 ├── package.json
-├── package-lock.json
-└── .env.example
+└── package-lock.json
 ---
 
 🚀 Future Improvements
