@@ -74,19 +74,31 @@ Wanderlust is a full-stack accommodation listing and booking web application ins
 | Render | Deployment |
 
 ---
-Screenshots
+## 📸 Screenshots
 
-[![Explore Page](./screenshots/explore.png)](./screenshots/explore.png)
+### 1. Explore Page
 
-[![Property Details](./screenshots/listing-details.png)](./screenshots/listing-details.png)
+[![Explore Page](./explore.png)](./explore.png)
 
-[![Booking](./screenshots/booking.png)](./screenshots/booking.png)
+### 2. Property Details Page
 
-[![Wishlist](./screenshots/wishlist.png)](./screenshots/wishlist.png)
+[![Property Details](./listing-details.png)](./listing-details.png)
 
-[![My Bookings](./screenshots/mybooking.png)](./screenshots/mybooking.png)
+### 3. Booking Modal
 
-[![Mobile View](./screenshots/mobile-view.png)](./screenshots/mobile-view.png)
+[![Booking](./booking.png)](./booking.png)
+
+### 4. Wishlist Page
+
+[![Wishlist](./wishlist.png)](./wishlist.png)
+
+### 5. My Bookings Page
+
+[![My Bookings](./mybooking.png)](./mybooking.png)
+
+### 6. Mobile Responsive View
+
+[![Mobile View](./mobile-view.png)](./mobile-view.png)
 Follow these steps to run the project locally.
 
 1. Clone the repository
