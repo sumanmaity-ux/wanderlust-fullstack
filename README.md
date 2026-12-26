@@ -203,7 +203,7 @@ Suman Maity
 B.Tech – Computer Science and Engineering
 
 - **GitHub:** [Suman Maity](https://github.com/sumanmaity-ux)
-- **LinkedIn:** [Connect with me](https://www.linkedin.com/in/suman-maity-64a624272/)
+- **LinkedIn:** [Connect with me](https://www.linkedin.com/in/suman-maity-64a624272)
 
 ---
 
