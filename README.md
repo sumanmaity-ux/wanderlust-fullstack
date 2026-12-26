@@ -155,9 +155,8 @@ http://localhost:8080/listings
 
 ---
 
-## 📁 Project Structure
+📁 Project Structure
 
-```text
 Wanderlust/
 │
 ├── controllers/
@@ -185,7 +184,7 @@ Wanderlust/
 ├── schema.js
 ├── package.json
 └── package-lock.json
-```text
+
 ---
 
 🚀 Future Improvements
@@ -197,14 +196,14 @@ Wanderlust/
 
 ---
 
-## 👨‍💻 Author
+👨‍💻 Author
 
-**Suman Maity**
+Suman Maity
 
 B.Tech – Computer Science and Engineering
 
-- 🔗 **GitHub Profile:** https://github.com/sumanmaity-ux
-- 💼 **LinkedIn Profile:** https://www.linkedin.com/in/suman-maity-64a624272
+- 🔗 GitHub Profile: "Visit My GitHub" (https://github.com/sumanmaity-ux)
+- 💼 LinkedIn Profile: "Visit My LinkedIn" (https://www.linkedin.com/in/suman-maity-64a624272)
 
 ---
 
