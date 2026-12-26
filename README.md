@@ -184,7 +184,7 @@ Wanderlust/
 ├── schema.js
 ├── package.json
 └── package-lock.json
-```text
+```
 ---
 
 🚀 Future Improvements
