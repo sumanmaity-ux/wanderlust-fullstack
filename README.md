@@ -196,14 +196,14 @@ Wanderlust/
 
 ---
 
-👨‍💻 Author
+## 👨‍💻 Author
 
-Suman Maity
+**Suman Maity**
 
 B.Tech – Computer Science and Engineering
 
-- GitHub: [Visit my GitHub Profile](https://github.com/sumanmaity-ux)
-- LinkedIn: [Connect with me on LinkedIn](https://www.linkedin.com/in/suman-maity-64a624272)
+- 🔗 **GitHub Profile:** [github.com/sumanmaity-ux](https://github.com/sumanmaity-ux)
+- 💼 **LinkedIn Profile:** [Connect with me](https://www.linkedin.com/in/suman-maity-64a624272)
 
 ---
 
