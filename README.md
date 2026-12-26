@@ -78,7 +78,7 @@ Wanderlust is a full-stack accommodation listing and booking web application ins
 
 1. Explore Page
 
-"Wanderlust Explore Page" (./screensshots/explore.png)
+"Wanderlust Explore Page" (screensshots/explore.png)
 
 Explore properties with destination search, category navigation, and price filters.
 
