@@ -202,8 +202,8 @@ Wanderlust/
 
 B.Tech – Computer Science and Engineering
 
-- 🔗 **GitHub Profile:** [github.com/sumanmaity-ux](https://github.com/sumanmaity-ux)
-- 💼 **LinkedIn Profile:** [Connect with me](https://www.linkedin.com/in/suman-maity-64a624272)
+- 🔗 GitHub Profile: https://github.com/sumanmaity-ux
+- 💼 LinkedIn Profile: https://www.linkedin.com/in/suman-maity-64a624272
 
 ---
 
