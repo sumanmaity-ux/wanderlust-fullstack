@@ -78,37 +78,37 @@ Wanderlust is a full-stack accommodation listing and booking web application ins
 
 1. Explore Page
 
-"Wanderlust Explore Page" (./screenshots/explore.png)
+"Wanderlust Explore Page" (./screensshots/explore.png)
 
 Explore properties with destination search, category navigation, and price filters.
 
 2. Property Details Page
 
-"Property Details Page" (./screenshots/listing-details.png)
+"Property Details Page" (./screensshots/listing-details.png)
 
 View property information, location maps, pricing, and guest reviews.
 
 3. Booking Modal
 
-"Booking Modal" (./screenshots/booking.png)
+"Booking Modal" (./screensshots/booking.png)
 
 Book a stay by selecting dates and guests with automatic price calculation.
 
 4. Wishlist Page
 
-"Wishlist Page" (./screenshots/wishlist.png)
+"Wishlist Page" (./screensshots/wishlist.png)
 
 Save and manage your favourite accommodation listings.
 
 5. My Bookings Page
 
-"My Bookings Page" (./screenshots/mybooking.png)
+"My Bookings Page" (./screensshots/mybooking.png)
 
 View and manage confirmed and cancelled bookings.
 
 6. Mobile Responsive View
 
-"Mobile Responsive View" (./screenshots/mobile-view.png)
+"Mobile Responsive View" (./screensshots/mobile-view.png)
 
 Responsive Wanderlust experience across mobile screen sizes.
 ⚙️ Installation and Setup
